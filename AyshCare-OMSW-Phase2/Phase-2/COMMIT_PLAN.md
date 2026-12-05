@@ -1,5 +1,7 @@
 # Aysh Care — commit plan for the final submission (one shared laptop)
 
+> **Status (5 Dec 2026): this was the plan, and it was executed differently.** The seven commits 51b9c8d … 7015bd1 on `feature/phase2-final-submission` were made by Claude on behalf of the team (git author "Claude"), not with the `--author` options below, and merged through PR #1 (merge commit ad60a59). The real history is in report Section 10.1.
+
 Repository: https://github.com/judymeloukk/aysh-care
 State checked on 5 Dec 2026: only `main`, one commit `7adb282` ("chore: import Aysh Care project base"), no pull request.
 That commit still holds the older files, so the final files from `AyshCare-Project.zip` (v4) still have to be committed.
