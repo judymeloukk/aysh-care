@@ -125,7 +125,7 @@ class AccountService:
         return self.users.by_id(user["user_id"])
 
     def _record_failure(self, user, now):
-        """Count the failure atomically: parallel wrong guesses each add one (code review PR #1)."""
+        """Count the failure atomically: parallel wrong guesses each add one (code review in the earlier base repository, its PR #1)."""
         with transaction():
             count = self.db.execute("UPDATE users SET failed_login_count = failed_login_count + 1 WHERE user_id = ?"
                                     " RETURNING failed_login_count", (user["user_id"],)).fetchone()[0]

@@ -257,7 +257,7 @@ def test_email_failure_does_not_roll_back_registration(app, client):
 
 
 def test_parallel_failed_logins_still_lock_the_account(app):
-    """Code review PR #1: the failure counter was read-then-written, so parallel guesses only counted once."""
+    """Code review in the earlier base repository (its PR #1): the failure counter was read-then-written, so parallel guesses only counted once."""
     import threading
     make_user(app)
     clients = [app.test_client() for _ in range(12)]
