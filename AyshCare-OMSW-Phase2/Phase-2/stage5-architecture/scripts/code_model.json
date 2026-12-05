@@ -737,6 +737,7 @@
     "category(category_id)",
     "find_active_by_category(category_id, today)",
     "search_active(keyword, category_id, in_stock_only, today)",
+    "featured(today, limit)",
     "find_sellable(product_id, today)",
     "find_by_id(product_id)"
    ],
@@ -771,6 +772,14 @@
     "addresses(user_id)",
     "address(user_id, address_id)"
    ],
+   "fields": []
+  },
+  "CatalogueNotEmpty": {
+   "module": "omsw/seed.py",
+   "bases": [
+    "Exception"
+   ],
+   "methods": [],
    "fields": []
   },
   "InvalidCredentials": {
@@ -876,6 +885,7 @@
     "category(category_id)",
     "category_products(category_id)",
     "search(keyword, category_id, in_stock_only)",
+    "featured(limit)",
     "product(product_id)"
    ],
    "fields": []
@@ -929,6 +939,7 @@
    "methods": [
     "__init__()",
     "for_customer(user_id)",
+    "customer_summary(user_id, recent)",
     "search(status, date_from, date_to, customer, limit)",
     "detail(order_id, user_id)",
     "dashboard()",
@@ -1036,6 +1047,7 @@
    "init_db_command()",
    "create_admin_command(name, email, phone, password)",
    "backup_db_command(target)",
+   "seed_demo_command()",
    "init_app(app)"
   ],
   "omsw/clock.py": [
@@ -1097,6 +1109,9 @@
    "login_required(view)",
    "role_required(role)",
    "init_app(app)"
+  ],
+  "omsw/seed.py": [
+   "seed_demo()"
   ],
   "omsw/services/alerts.py": [
    "default_observers()",
