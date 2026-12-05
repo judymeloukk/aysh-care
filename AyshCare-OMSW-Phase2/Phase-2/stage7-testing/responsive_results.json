@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-05T11:14:08+00:00",
- "chrome": "/tmp/chromium",
- "python": "3.12.3",
+ "generated_at": "2026-12-05T18:04:39+00:00",
+ "chrome": "/usr/bin/google-chrome",
+ "python": "3.13.18",
  "widths": {
   "mobile-360": [
    360,
@@ -76,6 +76,26 @@
    "overflow_px": 0,
    "menu_collapsed": true,
    "screenshot": "register__mobile-360.png"
+  },
+  {
+   "page": "forgot-password",
+   "path": "/forgot-password",
+   "role": "guest",
+   "viewport": "mobile-360",
+   "status": 200,
+   "overflow_px": 0,
+   "menu_collapsed": true,
+   "screenshot": "forgot-password__mobile-360.png"
+  },
+  {
+   "page": "order-confirmation",
+   "path": "/checkout/done/1",
+   "role": "customer",
+   "viewport": "mobile-360",
+   "status": 200,
+   "overflow_px": 0,
+   "menu_collapsed": true,
+   "screenshot": "order-confirmation__mobile-360.png"
   },
   {
    "page": "cart",
@@ -218,6 +238,56 @@
    "screenshot": "admin-settings__mobile-360.png"
   },
   {
+   "page": "admin-product-new",
+   "path": "/admin/products/new",
+   "role": "admin",
+   "viewport": "mobile-360",
+   "status": 200,
+   "overflow_px": 0,
+   "menu_collapsed": true,
+   "screenshot": "admin-product-new__mobile-360.png"
+  },
+  {
+   "page": "admin-product-edit",
+   "path": "/admin/products/1/edit",
+   "role": "admin",
+   "viewport": "mobile-360",
+   "status": 200,
+   "overflow_px": 0,
+   "menu_collapsed": true,
+   "screenshot": "admin-product-edit__mobile-360.png"
+  },
+  {
+   "page": "admin-categories",
+   "path": "/admin/categories",
+   "role": "admin",
+   "viewport": "mobile-360",
+   "status": 200,
+   "overflow_px": 0,
+   "menu_collapsed": true,
+   "screenshot": "admin-categories__mobile-360.png"
+  },
+  {
+   "page": "admin-user-detail",
+   "path": "/admin/users/2",
+   "role": "admin",
+   "viewport": "mobile-360",
+   "status": 200,
+   "overflow_px": 0,
+   "menu_collapsed": true,
+   "screenshot": "admin-user-detail__mobile-360.png"
+  },
+  {
+   "page": "admin-audit",
+   "path": "/admin/audit",
+   "role": "admin",
+   "viewport": "mobile-360",
+   "status": 200,
+   "overflow_px": 0,
+   "menu_collapsed": true,
+   "screenshot": "admin-audit__mobile-360.png"
+  },
+  {
    "page": "home",
    "path": "/",
    "role": "guest",
@@ -276,6 +346,26 @@
    "overflow_px": 0,
    "menu_collapsed": true,
    "screenshot": "register__tablet-768.png"
+  },
+  {
+   "page": "forgot-password",
+   "path": "/forgot-password",
+   "role": "guest",
+   "viewport": "tablet-768",
+   "status": 200,
+   "overflow_px": 0,
+   "menu_collapsed": true,
+   "screenshot": "forgot-password__tablet-768.png"
+  },
+  {
+   "page": "order-confirmation",
+   "path": "/checkout/done/1",
+   "role": "customer",
+   "viewport": "tablet-768",
+   "status": 200,
+   "overflow_px": 0,
+   "menu_collapsed": true,
+   "screenshot": "order-confirmation__tablet-768.png"
   },
   {
    "page": "cart",
@@ -418,6 +508,56 @@
    "screenshot": "admin-settings__tablet-768.png"
   },
   {
+   "page": "admin-product-new",
+   "path": "/admin/products/new",
+   "role": "admin",
+   "viewport": "tablet-768",
+   "status": 200,
+   "overflow_px": 0,
+   "menu_collapsed": true,
+   "screenshot": "admin-product-new__tablet-768.png"
+  },
+  {
+   "page": "admin-product-edit",
+   "path": "/admin/products/1/edit",
+   "role": "admin",
+   "viewport": "tablet-768",
+   "status": 200,
+   "overflow_px": 0,
+   "menu_collapsed": true,
+   "screenshot": "admin-product-edit__tablet-768.png"
+  },
+  {
+   "page": "admin-categories",
+   "path": "/admin/categories",
+   "role": "admin",
+   "viewport": "tablet-768",
+   "status": 200,
+   "overflow_px": 0,
+   "menu_collapsed": true,
+   "screenshot": "admin-categories__tablet-768.png"
+  },
+  {
+   "page": "admin-user-detail",
+   "path": "/admin/users/2",
+   "role": "admin",
+   "viewport": "tablet-768",
+   "status": 200,
+   "overflow_px": 0,
+   "menu_collapsed": true,
+   "screenshot": "admin-user-detail__tablet-768.png"
+  },
+  {
+   "page": "admin-audit",
+   "path": "/admin/audit",
+   "role": "admin",
+   "viewport": "tablet-768",
+   "status": 200,
+   "overflow_px": 0,
+   "menu_collapsed": true,
+   "screenshot": "admin-audit__tablet-768.png"
+  },
+  {
    "page": "home",
    "path": "/",
    "role": "guest",
@@ -476,6 +616,26 @@
    "overflow_px": 0,
    "menu_collapsed": false,
    "screenshot": "register__desktop-1280.png"
+  },
+  {
+   "page": "forgot-password",
+   "path": "/forgot-password",
+   "role": "guest",
+   "viewport": "desktop-1280",
+   "status": 200,
+   "overflow_px": 0,
+   "menu_collapsed": false,
+   "screenshot": "forgot-password__desktop-1280.png"
+  },
+  {
+   "page": "order-confirmation",
+   "path": "/checkout/done/1",
+   "role": "customer",
+   "viewport": "desktop-1280",
+   "status": 200,
+   "overflow_px": 0,
+   "menu_collapsed": false,
+   "screenshot": "order-confirmation__desktop-1280.png"
   },
   {
    "page": "cart",
@@ -616,7 +776,57 @@
    "overflow_px": 0,
    "menu_collapsed": false,
    "screenshot": "admin-settings__desktop-1280.png"
+  },
+  {
+   "page": "admin-product-new",
+   "path": "/admin/products/new",
+   "role": "admin",
+   "viewport": "desktop-1280",
+   "status": 200,
+   "overflow_px": 0,
+   "menu_collapsed": false,
+   "screenshot": "admin-product-new__desktop-1280.png"
+  },
+  {
+   "page": "admin-product-edit",
+   "path": "/admin/products/1/edit",
+   "role": "admin",
+   "viewport": "desktop-1280",
+   "status": 200,
+   "overflow_px": 0,
+   "menu_collapsed": false,
+   "screenshot": "admin-product-edit__desktop-1280.png"
+  },
+  {
+   "page": "admin-categories",
+   "path": "/admin/categories",
+   "role": "admin",
+   "viewport": "desktop-1280",
+   "status": 200,
+   "overflow_px": 0,
+   "menu_collapsed": false,
+   "screenshot": "admin-categories__desktop-1280.png"
+  },
+  {
+   "page": "admin-user-detail",
+   "path": "/admin/users/2",
+   "role": "admin",
+   "viewport": "desktop-1280",
+   "status": 200,
+   "overflow_px": 0,
+   "menu_collapsed": false,
+   "screenshot": "admin-user-detail__desktop-1280.png"
+  },
+  {
+   "page": "admin-audit",
+   "path": "/admin/audit",
+   "role": "admin",
+   "viewport": "desktop-1280",
+   "status": 200,
+   "overflow_px": 0,
+   "menu_collapsed": false,
+   "screenshot": "admin-audit__desktop-1280.png"
   }
  ],
- "browser_version": "158.0.8127.0"
+ "browser_version": "158.0.8127.88"
 }

@@ -95,7 +95,7 @@ def test_search_input_is_treated_as_text(client, catalog, q):
 
 
 def test_home_shows_delivery_terms_from_settings(app, client):
-    """Code review PR #1 (CLAUDE.md: business values come from the settings table, never code)."""
+    """Code review in the earlier base repository (its PR #1) (CLAUDE.md: business values come from the settings table, never code)."""
     from omsw.db import get_db
     with app.app_context():
         db = get_db()

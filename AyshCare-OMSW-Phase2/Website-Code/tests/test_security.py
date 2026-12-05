@@ -92,7 +92,7 @@ def test_logout_ends_session(guarded_app):
 @pytest.mark.parametrize("target", ["/%09/evil.example/x", "//evil.example", "/\\evil.example", "https://evil.example/",
                                     "/%0d%0a/evil.example", "/ /evil.example"])
 def test_login_next_cannot_redirect_off_site(app, client, target):
-    """Code review PR #1: a tab/newline after the first slash turned ?next= into an open redirect."""
+    """Code review in the earlier base repository (its PR #1): a tab/newline after the first slash turned ?next= into an open redirect."""
     make_user(app)
     from tests.conftest import post_form
     r = post_form(client, f"/login?next={target}", {"email": "cust@example.com", "password": "Passw0rd!"}, get_url="/login")

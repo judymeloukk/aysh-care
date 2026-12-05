@@ -129,13 +129,18 @@ def main():
 
         pages = [("guest", "home", "/"), ("guest", "category", "/category/1"), ("guest", "product", "/product/3"),
                  ("guest", "search", "/search?q=500"), ("guest", "login", "/login"), ("guest", "register", "/register"),
+                 ("guest", "forgot-password", "/forgot-password"),
+                 ("customer", "order-confirmation", f"/checkout/done/{order_id}"),
                  ("customer", "cart", "/cart"), ("customer", "checkout", "/checkout"), ("customer", "orders", "/orders"),
                  ("customer", "order-detail", f"/orders/{order_id}"), ("customer", "invoice", f"/orders/{order_id}/invoice"),
                  ("customer", "account", "/account"),
                  ("admin", "admin-dashboard", "/admin"), ("admin", "admin-products", "/admin/products"),
                  ("admin", "admin-orders", "/admin/orders"), ("admin", "admin-order-detail", f"/admin/orders/{order_id}"),
                  ("admin", "admin-prescriptions", "/admin/prescriptions"), ("admin", "admin-inventory", "/admin/inventory"),
-                 ("admin", "admin-users", "/admin/users"), ("admin", "admin-settings", "/admin/settings")]
+                 ("admin", "admin-users", "/admin/users"), ("admin", "admin-settings", "/admin/settings"),
+                 ("admin", "admin-product-new", "/admin/products/new"), ("admin", "admin-product-edit", "/admin/products/1/edit"),
+                 ("admin", "admin-categories", "/admin/categories"), ("admin", "admin-user-detail", "/admin/users/2"),
+                 ("admin", "admin-audit", "/admin/audit")]
         states = {"guest": None, "customer": cust_state, "admin": admin_state}
         for wname, (w, h) in WIDTHS.items():
             for role in ("guest", "customer", "admin"):
