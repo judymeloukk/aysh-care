@@ -145,7 +145,7 @@ Type the commands **one line at a time**.
 **Windows (Command Prompt)**
 
 ```
-git clone https://github.com/<your-team>/aysh-care.git
+git clone https://github.com/judymeloukk/aysh-care.git
 cd aysh-care\Website-Code
 python -m venv .venv
 .venv\Scripts\activate
@@ -159,7 +159,7 @@ flask --app omsw run
 **macOS / Linux**
 
 ```
-git clone https://github.com/<your-team>/aysh-care.git
+git clone https://github.com/judymeloukk/aysh-care.git
 cd aysh-care/Website-Code
 python3 -m venv .venv
 source .venv/bin/activate
