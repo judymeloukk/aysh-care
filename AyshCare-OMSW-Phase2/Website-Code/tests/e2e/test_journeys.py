@@ -181,6 +181,10 @@ def test_order_invoice_and_admin_pages_fit_360px(browser, live):
                  "/admin/prescriptions", "/admin/inventory", "/admin/users", "/admin/settings", "/admin/audit"):
         pg.goto(path)
         wide[path] = _overflow(pg)
+    pg.goto("/admin/users")   # customer detail with an order-history table (found scrolling at 360 px on 5 Dec 2026)
+    user_path = pg.get_by_role("link", name=re.compile("Mona")).first.get_attribute("href")
+    pg.goto(user_path)
+    wide[user_path] = _overflow(pg)
     ctx.close()
     assert {p: px for p, px in wide.items() if px > 0} == {}
 
