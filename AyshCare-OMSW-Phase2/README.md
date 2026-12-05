@@ -40,7 +40,7 @@ categories, stock, customers and business settings.
 | Stack | Python 3.12+ · Flask 3.1 · Jinja2 · SQLite 3 · Bootstrap 5.3 (vendored) |
 | Tests | 204 test cases (pytest; 16 run in headless Chrome with Playwright), all passing on the last run |
 | Requirements | 115 (FR-001 … FR-082, NFR-001 … NFR-033): 102 verified by tests, 9 partly, 0 failed ([checklist](Website-Code/docs/verification/REQUIREMENTS_CHECKLIST.md)) |
-| Coverage | 93.0 % of business-logic lines |
+| Coverage | 93.0 % of business-logic lines (`omsw/services`, `repositories`, `adapters`, `domain.py`); 92.8 % of the whole `omsw` package |
 
 ## Contents
 
@@ -110,7 +110,7 @@ aysh-care/
 │   ├── stage4-class-diagrams/ class diagrams V2 and V3 (design patterns)
 │   ├── stage5-architecture/   architecture, package, implementation (MVC) and object diagrams
 │   ├── stage6-design-patterns/ Observer, Adapter, Repository as implemented
-│   ├── stage7-testing/        responsive measurements and 60 screenshots
+│   ├── stage7-testing/        responsive measurements and 81 screenshots
 │   ├── poster/                A2 poster (PDF)
 │   ├── AyshCare_Phase2_Architecture_Implementation_Testing.docx   the Phase 2 report
 │   ├── DIAGRAM_INVENTORY.md   every diagram with its review status
